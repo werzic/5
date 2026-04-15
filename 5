@@ -1,48 +1,50 @@
 #include <iostream>
 using namespace std;
-
 int main() {
-    int op;
-    double a, b, res;
-    
-    cout << "Выберите операцию:\n";
-    cout << "1 - Сложение\n2 - Вычитание\n3 - Умножение\n4 - Деление\n5 - Остаток\n";
-    cin >> op;
-    
-    cout << "Введите два числа: ";
-    cin >> a >> b;
-    
-    if (op == 1) {
-        res = a + b;
-        cout << "[+] " << a << " + " << b << " = " << res;
-    }
-    else if (op == 2) {
-        res = a - b;
-        cout << "[-] " << a << " - " << b << " = " << res;
-    }
-    else if (op == 3) {
-        res = a * b;
-        cout << "[*] " << a << " * " << b << " = " << res;
-    }
-    else if (op == 4) {
-        if (b != 0) {
-            res = a / b;
-            cout << "[/] " << a << " / " << b << " = " << res;
-        } else {
-            cout << "Ошибка: деление на 0!";
-        }
-    }
-    else if (op == 5) {
-        if (b != 0) {
-            int ia = a, ib = b;
-            cout << "[%] " << ia << " % " << ib << " = " << ia % ib;
-        } else {
-            cout << "Ошибка: деление на 0!";
-        }
-    }
-    else {
-        cout << "Неверная операция!";
-    }
-    
-    return 0;
+	setlocale(0, "");
+	int op;
+	int a, b;
+	double res;
+
+	cout << "Выберите операцию:\n";
+	cout << "1 - Сложение\n2 - Вычитание\n3 - Умножение\n4 - Деление\n5 - Остаток\n";
+	cin >> op;
+
+	cout << "Введите два числа: ";
+	cin >> a >> b;
+
+	if (op == 1) {
+		res = a + b;
+		cout << "[+] " << a << " + " << b << " = " << res;
+	}
+	else if (op == 2) {
+		res = a - b;
+		cout << "[-] " << a << " - " << b << " = " << res;
+	}
+	else if (op == 3) {
+		res = a * b;
+		cout << "[*] " << a << " * " << b << " = " << res;
+	}
+	else if (op == 4) {
+		if (b != 0) {
+			res = a / b;
+			cout << "[/] " << a << " / " << b << " = " << res;
+		}
+		else {
+			cout << "Ошибка: деление на 0!";
+		}
+	}
+	else if (op == 5) {
+		if (b != 0) {
+			cout << "[%] " << a << " % " << b << " = " << a % b;
+		}
+		else {
+			cout << "Ошибка: деление на 0!";
+		}
+	}
+	else {
+		cout << "Неверная операция!";
+	}
+
+	return 0;
 }
